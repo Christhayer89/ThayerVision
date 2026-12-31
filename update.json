@@ -1,1 +1,1 @@
-{"versionCode": 18, "versionName": "1.5.1", "apkUrl": "https://github.com/Christhayer89/ThayerVision/releases/download/v1.5.1/thayervision-1.5.1.apk", "changelog": "Player panel smaller + opaque, total time removed. No seek/pause while overlay hidden. Seekable progress bar: Up to focus, Left/Right scrub, Center commits, Back cancels."}
+{"versionCode": 19, "versionName": "1.5.2", "apkUrl": "https://github.com/Christhayer89/ThayerVision/releases/download/v1.5.2/thayervision-1.5.2.apk", "changelog": "Up Next card moved to the bottom-right corner."}
